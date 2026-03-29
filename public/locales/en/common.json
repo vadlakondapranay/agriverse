@@ -1,0 +1,197 @@
+{
+  "appName": "AgriVerse",
+  "nav": {
+    "home": "Home",
+    "cropRecommendation": "Crop Recommendation",
+    "pestDetection": "Pest Detection",
+    "cropHealth": "Crop Health",
+    "yieldPrediction": "Yield Prediction",
+    "alerts": "Alerts",
+    "schemes": "Government Schemes",
+    "assistant": "Voice Assistant",
+    "profile": "Profile",
+    "cropAnalytics": "Crop Analytics",
+    "language": "Language"
+  },
+  "cropRecommendation": {
+    "title": "AI-Based Crop Recommendation",
+    "location": "Location",
+    "soilType": "Soil Type",
+    "budget": "Budget (₹)",
+    "previousCrop": "Previous Crop",
+    "season": "Season",
+    "getRecommendation": "Get Recommendation",
+    "recommendedCrop": "Recommended Crop",
+    "fertilizer": "Fertilizer Recommendations",
+    "pesticide": "Pesticide Recommendations",
+    "other": "Other"
+  },
+  "pestDetection": {
+    "title": "Pest & Disease Detection",
+    "uploadImage": "Upload Image",
+    "duration": "Duration",
+    "detect": "Detect Problem",
+    "solution": "Solution",
+    "traditionalMethods": "Traditional Methods",
+    "pesticides": "Recommended Pesticides"
+  },
+  "cropHealth": {
+    "title": "Satellite-Based Crop Health",
+    "status": "Crop Health Status",
+    "healthy": "Healthy",
+    "moderate": "Moderate",
+    "poor": "Poor"
+  },
+  "yieldPrediction": {
+    "title": "Yield Prediction & Profit Estimator",
+    "crop": "Crop",
+    "area": "Cultivated Area (Acres)",
+    "bags": "Number of Bags",
+    "marketPrice": "Market Price (₹/bag)",
+    "investment": "Money Invested (₹)",
+    "calculate": "Calculate Profit",
+    "profit": "Estimated Profit",
+    "revenue": "Total Revenue"
+  },
+  "schemes": {
+    "title": "Government Schemes",
+    "learnMore": "Learn More"
+  },
+  "assistant": {
+    "title": "Voice Farming Assistant",
+    "speak": "Speak",
+    "listening": "Listening...",
+    "stopListening": "Stop Listening",
+    "questions": "Pre-written Questions",
+    "ask": "Ask Question"
+  },
+  "soilTypes": {
+    "alluvial": "Alluvial",
+    "black": "Black (Regur)",
+    "red": "Red",
+    "laterite": "Laterite",
+    "mountain": "Mountain/Desert",
+    "saline": "Saline/Alkaline"
+  },
+  "crops": {
+    "rice": "Rice",
+    "wheat": "Wheat",
+    "cotton": "Cotton",
+    "sugarcane": "Sugarcane",
+    "maize": "Maize"
+  },
+  "seasons": {
+    "rabi": "Rabi",
+    "kharif": "Kharif",
+    "monsoon": "Monsoon",
+    "summer": "Summer"
+  },
+  "durations": {
+    "1day": "1 Day",
+    "2days": "2 Days",
+    "1week": "1 Week",
+    "more": "More than 1 Week"
+  },
+  "home": {
+    "features": {
+      "cropRecommendation": "Get AI-powered crop recommendations based on location, soil type, and season",
+      "pestDetection": "Detect pests and diseases from plant images with instant solutions",
+      "cropHealth": "Monitor crop health using satellite imagery and NDVI analysis",
+      "yieldPrediction": "Predict yield and estimate profits for your crops",
+      "alerts": "Get weather alerts and risk assessments for your farm",
+      "schemes": "Access information about government farming schemes",
+      "assistant": "Voice-based multilingual farming assistant"
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "loginTitle": "Login to Your Account",
+    "registerTitle": "Create New Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign Up",
+    "signIn": "Sign In",
+    "forgotPassword": "Forgot Password?",
+    "loginSuccess": "Login successful!",
+    "registerSuccess": "Registration successful!",
+    "loginError": "Invalid email or password",
+    "registerError": "Registration failed. Please try again.",
+    "logout": "Logout"
+  },
+  "alerts": {
+    "title": "Risks & Alerts",
+    "weatherAlert": "Weather Alert",
+    "risk": "Risk",
+    "solution": "Solution",
+    "sampleRisks": {
+      "rain": {
+        "title": "Heavy Rainfall Expected",
+        "risk": "Heavy rainfall of 50-75mm expected in next 24 hours. May cause waterlogging, root rot, and crop damage. Standing water can lead to nutrient leaching.",
+        "solution": "1. Ensure proper drainage by cleaning channels. 2. Cover sensitive crops with protective sheets. 3. Harvest mature crops if possible. 4. Store harvested crops in dry, elevated place. 5. Apply fungicides to prevent fungal diseases. 6. Avoid fertilizer application before rain."
+      },
+      "drought": {
+        "title": "Drought Conditions",
+        "risk": "Low rainfall and high temperatures expected. Soil moisture levels dropping. Crops may experience water stress, reduced growth, and yield loss.",
+        "solution": "1. Increase irrigation frequency. 2. Use mulching to retain soil moisture. 3. Apply water in early morning or evening. 4. Use drip irrigation for efficiency. 5. Consider drought-resistant crop varieties. 6. Reduce plant density if needed."
+      },
+      "wind": {
+        "title": "Strong Winds Alert",
+        "risk": "Strong winds of 15-20 m/s expected. May cause lodging in tall crops, damage to greenhouse structures, and spread of pests/diseases.",
+        "solution": "1. Stake tall crops like maize and sugarcane. 2. Secure greenhouse covers and structures. 3. Harvest if crops are ready. 4. Avoid spraying pesticides during windy conditions. 5. Use windbreaks if available. 6. Check for damage after wind subsides."
+      },
+      "frost": {
+        "title": "Frost Warning",
+        "risk": "Low temperatures below 5°C expected. Frost can damage tender crops, cause cell damage, and reduce yield significantly.",
+        "solution": "1. Cover sensitive crops with protective sheets or cloth. 2. Use frost protection methods like sprinkler irrigation. 3. Harvest tender crops if possible. 4. Apply anti-transpirants. 5. Use row covers for vegetables. 6. Monitor temperature closely."
+      },
+      "pest": {
+        "title": "High Pest Activity Risk",
+        "risk": "Weather conditions favorable for pest outbreaks. High humidity and moderate temperatures can lead to increased pest populations.",
+        "solution": "1. Monitor crops regularly for pest signs. 2. Apply preventive pesticides. 3. Use biological control methods. 4. Remove affected plant parts. 5. Maintain proper spacing for air circulation. 6. Use pheromone traps for monitoring."
+      },
+      "disease": {
+        "title": "Disease Outbreak Risk",
+        "risk": "High humidity and warm conditions create favorable environment for fungal and bacterial diseases. Risk of blight, rust, and leaf spot diseases.",
+        "solution": "1. Apply preventive fungicides. 2. Ensure proper spacing for air circulation. 3. Avoid overhead watering. 4. Remove and destroy infected plant parts. 5. Practice crop rotation. 6. Use disease-resistant varieties next season."
+      }
+    }
+  },
+  "common": {
+    "select": "Select",
+    "enter": "Enter",
+    "type": "Type",
+    "processing": "Processing...",
+    "loading": "Loading...",
+    "calculating": "Calculating...",
+    "analyzing": "Analyzing...",
+    "detecting": "Detecting...",
+    "analyze": "Analyze",
+    "auto": "Auto",
+    "autoDetect": "Enter location or click to auto-detect",
+    "variety": "Variety",
+    "recommendedCropText": "Recommended crop",
+    "selectSoilType": "Select Soil Type",
+    "selectPreviousCrop": "Select Previous Crop",
+    "selectSeason": "Select Season",
+    "selectDuration": "Select Duration",
+    "enterCropName": "Enter crop name",
+    "enterLocation": "Enter location/coordinates",
+    "typeMessage": "Type your message...",
+    "startConversation": "Start a conversation or select a pre-written question",
+    "enterLocationAlerts": "Enter a location to get live weather alerts and risk assessments",
+    "enterLocationHealth": "Enter a location to analyze crop health using satellite imagery",
+    "commonRisks": "Common Risks & Solutions",
+    "liveAlerts": "Live Weather Alerts",
+    "welcome": "Welcome to",
+    "description": "Your comprehensive AI-powered agricultural assistance platform supporting multiple languages",
+    "error": "Sorry, I encountered an error. Please try again.",
+    "speechNotSupported": "Speech recognition not supported in your browser"
+  }
+}
+
